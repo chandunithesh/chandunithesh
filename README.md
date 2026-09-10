@@ -119,8 +119,6 @@ Built using HTML, JavaScript, JSON Server, and REST APIs. Integrated multiple AP
 
 Developed a banking application using JavaFX and Java with deposit, withdrawal, balance inquiry, and fund transfer features.
 
-Implemented **OOP concepts** and integrated **Oracle SQL** for secure transaction and account data management.
-
 ![Java](https://img.shields.io/badge/Java-FF6F00?style=for-the-badge\&logo=openjdk\&logoColor=white)
 ![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-FF0000?style=for-the-badge\&logo=oracle\&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-00C2FF?style=for-the-badge\&logo=java\&logoColor=white)
@@ -145,7 +143,20 @@ Designed a RESTful Email API using Java and Spring Boot for secure, scalable, an
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square\&logo=apachemaven\&logoColor=white)
 
 </td>
-// Nxt Project //
+
+<td width="50%" valign="top">
+
+### 🌐 IP Intelligence & Network Analysis Dashboard
+
+`SEPTEMBER 2026`
+
+Developed a responsive React application using IP geolocation and network intelligence APIs to analyze public IPv4/IPv6 addresses and display geolocation, ISP, and network details.
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![API Integration](https://img.shields.io/badge/API%20Integration-009688?style=for-the-badge\&logo=postman\&logoColor=white)
+
+</td>
+
 </tr>
 </table>
 
