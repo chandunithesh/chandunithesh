@@ -18,7 +18,7 @@ My research on supply chain optimization was published at the **ICMM Conference 
 
 I thrive at the intersection of clean code, data-driven thinking, and impactful problem-solving — always looking to build things that matter.
 
-📍 **Hyderabad, Telangana, IN**   |   📬 **[chandunithesh@gmail.com](mailto:chandunithesh@gmail.com)**   |   🌐 **[Portfolio](https://chandunithesh.github.io/Chandu-Nithesh-Portfolio)**
+📍 **Hyderabad, Telangana, IN**   |   📬 **[chandunithesh@gmail.com](mailto:chandunithesh@gmail.com)**   |   🌐 **[Portfolio](https://chandunithesh.github.io/Chandu_Nithesh/)**
 
 ---
 
